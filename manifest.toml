@@ -5,7 +5,7 @@ name = "Lemmy"
 description.en = "Link aggregator/Reddit clone for the fediverse"
 description.fr = "Agrégateur de liens/clone Reddit pour le fedivers"
 
-version = "0.19.20~ynh10"
+version = "0.19.20~ynh11"
 
 maintainers = []
 
@@ -81,8 +81,8 @@ ram.runtime = "197M"
     arm64.sha256 = "6ed41534b903fedb7e48824b85358e5abbaa3b756a621987d0bfd34355b2f7bd"
 
     [resources.sources.lemmy-translations]
-    url = "https://github.com/LemmyNet/lemmy-translations/archive/8e32a9e3340d2b82057274a8272b8ab16b966852.tar.gz"
-    sha256 = "62e6f2a39be13cc71cbf3860eb47c98d78c4fde6b2577443b477675e3c018dc7"
+    url = "https://github.com/LemmyNet/lemmy-translations/archive/6df5892512eadc2463954d9c37c68cae2ad4fc8d.tar.gz"
+    sha256 = "f6f0b56ca383ac1fe0529d85840b546d3c600a9d3f7c0fdc0f3164289fe98ddd"
     autoupdate.upstream = "https://github.com/LemmyNet/lemmy-translations/"
     autoupdate.strategy = "latest_github_commit"
 
