@@ -1,6 +1,7 @@
 [Unit]
 Description=Lemmy: Link aggregator
-After=network.target
+After=network.target postgresql.service
+Wants=postgresql.service
 
 [Service]
 Type=simple
@@ -12,6 +13,7 @@ ExecStart=__INSTALL_DIR__/lemmy/lemmy
 StandardOutput=append:/var/log/__APP__/__APP__.log
 StandardError=inherit
 Restart=always
+RestartSec=10
 
 # Sandboxing options to harden security
 # Depending on specificities of your service/app, you may need to tweak these 
